@@ -23,7 +23,7 @@ public class NextEventWidgetProvider extends AppWidgetProvider {
 
             // For Week 4, keep static text; Week 5 can sync with real data
             views.setTextViewText(R.id.widgetTitle, "Next Event: CS5520");
-            views.setTextViewText(R.id.widgetSubtitle, "Mon 3:00 PM • Room 101");
+            views.setTextViewText(R.id.widgetSubtitle, "Fri 9:00 AM • Room 916");
 
             Intent intent = new Intent(context, MainActivity.class);
             PendingIntent pendingIntent = PendingIntent.getActivity(
